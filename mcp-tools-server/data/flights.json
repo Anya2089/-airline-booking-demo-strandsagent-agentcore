@@ -1,0 +1,267 @@
+{
+  "flights": [
+    {
+      "flight_number": "UA1234",
+      "route": "SFO-NYC",
+      "scheduled_departure": "2026-01-25T14:00:00",
+      "status": "CANCELLED",
+      "cancellation_reason": "WEATHER",
+      "airline": "United Airlines",
+      "aircraft": "Boeing 737",
+      "description": "场景A: 已取消航班"
+    },
+    {
+      "flight_number": "UA5678",
+      "route": "NYC-LHR",
+      "scheduled_departure": "2026-02-10T18:00:00",
+      "status": "ON_TIME",
+      "airline": "United Airlines",
+      "aircraft": "Boeing 787",
+      "description": "场景B: 正常航班"
+    },
+    {
+      "flight_number": "UA5679",
+      "route": "SFO-LAX",
+      "scheduled_departure": "2026-01-27T14:00:00",
+      "status": "ON_TIME",
+      "airline": "United Airlines",
+      "aircraft": "Airbus A320",
+      "description": "场景C: 原航班（周一）"
+    },
+    {
+      "flight_number": "UA5680",
+      "route": "SFO-LAX",
+      "scheduled_departure": "2026-01-28T10:00:00",
+      "status": "ON_TIME",
+      "fare": 180.00,
+      "available_seats": 45,
+      "airline": "United Airlines",
+      "aircraft": "Airbus A320",
+      "description": "场景C: 改签目标航班（周二10:00）"
+    },
+    {
+      "flight_number": "UA5682",
+      "route": "SFO-LAX",
+      "scheduled_departure": "2026-01-28T14:00:00",
+      "status": "ON_TIME",
+      "fare": 180.00,
+      "available_seats": 32,
+      "airline": "United Airlines",
+      "aircraft": "Airbus A320",
+      "description": "场景C: 备选航班2（周二14:00）"
+    },
+    {
+      "flight_number": "UA5684",
+      "route": "SFO-LAX",
+      "scheduled_departure": "2026-01-28T18:00:00",
+      "status": "ON_TIME",
+      "fare": 210.00,
+      "available_seats": 28,
+      "airline": "United Airlines",
+      "aircraft": "Airbus A320",
+      "description": "场景C: 备选航班3（周二18:00，票价+$30）"
+    },
+    {
+      "flight_number": "UA9012",
+      "route": "SFO-LAX",
+      "scheduled_departure": "2026-01-27T14:00:00",
+      "status": "ON_TIME",
+      "airline": "United Airlines",
+      "aircraft": "Airbus A320",
+      "description": "场景C对比: 普通会员原航班"
+    },
+    {
+      "flight_number": "UA100",
+      "route": "SFO-NYC",
+      "scheduled_departure": "2026-02-04T08:00:00",
+      "status": "ON_TIME",
+      "airline": "United Airlines",
+      "aircraft": "Boeing 777",
+      "fare_economy": 350.00,
+      "fare_business": 1200.00,
+      "fare_first": 2500.00,
+      "available_seats": {
+        "Economy": ["12A", "12B", "12C", "15A", "15B", "15C"],
+        "Business": ["2A", "2B", "3A", "3B", "4A", "4B"],
+        "First": ["1A", "1B"]
+      },
+      "description": "场景E: Emily 首次订票航班"
+    },
+    {
+      "flight_number": "UA102",
+      "route": "SFO-NYC",
+      "scheduled_departure": "2026-02-04T12:00:00",
+      "status": "ON_TIME",
+      "airline": "United Airlines",
+      "aircraft": "Boeing 777",
+      "fare_economy": 320.00,
+      "fare_business": 1100.00,
+      "fare_first": 2300.00,
+      "available_seats": {
+        "Economy": ["10A", "10B", "11A", "11B"],
+        "Business": ["2A", "2B", "3A"],
+        "First": ["1A"]
+      },
+      "description": "场景E: 备选航班"
+    },
+    {
+      "flight_number": "UA104",
+      "route": "SFO-NYC",
+      "scheduled_departure": "2026-02-04T18:00:00",
+      "status": "ON_TIME",
+      "airline": "United Airlines",
+      "aircraft": "Boeing 777",
+      "fare_economy": 380.00,
+      "fare_business": 1300.00,
+      "fare_first": 2700.00,
+      "available_seats": {
+        "Economy": ["8A", "8B", "9A", "9B"],
+        "Business": ["2A", "3A", "3B"],
+        "First": ["1A", "1B"]
+      },
+      "description": "场景E: 备选航班"
+    },
+    {
+      "flight_number": "UA200",
+      "route": "LAX-SEA",
+      "scheduled_departure": "2026-02-05T10:00:00",
+      "status": "ON_TIME",
+      "airline": "United Airlines",
+      "aircraft": "Airbus A320",
+      "fare_economy": 280.00,
+      "fare_business": 980.00,
+      "available_seats": {
+        "Economy": ["10A", "10B", "11A", "11B", "12A"],
+        "Business": ["1A", "1B", "2A", "2B"]
+      },
+      "description": "场景E: Session 2 订票航班"
+    },
+    {
+      "flight_number": "UA300",
+      "route": "NYC-MIA",
+      "scheduled_departure": "2026-02-06T14:00:00",
+      "status": "ON_TIME",
+      "airline": "United Airlines",
+      "aircraft": "Boeing 737",
+      "fare_economy": 220.00,
+      "fare_business": 750.00,
+      "available_seats": {
+        "Economy": ["8A", "8B", "9A", "9B", "10A"],
+        "Business": ["3A", "3B", "4A", "4B"]
+      },
+      "description": "场景E: Session 3 订票航班"
+    },
+    {
+      "flight_number": "UA401",
+      "route": "NYC-LAX",
+      "scheduled_departure": "2026-02-10T08:00:00",
+      "status": "ON_TIME",
+      "airline": "United Airlines",
+      "aircraft": "Boeing 777",
+      "fare_economy": 320.00,
+      "fare_business": 1100.00,
+      "available_seats": {
+        "Economy": ["12A", "12B", "12C", "12D", "14A", "14B", "14C"],
+        "Business": ["2A", "2B", "3A", "3B"]
+      },
+      "meal_options": ["Standard", "Vegetarian", "Kosher", "Halal"],
+      "description": "场景E-LTM: NYC-LA 早班"
+    },
+    {
+      "flight_number": "UA403",
+      "route": "NYC-LAX",
+      "scheduled_departure": "2026-02-10T10:15:00",
+      "status": "ON_TIME",
+      "airline": "United Airlines",
+      "aircraft": "Boeing 777",
+      "fare_economy": 350.00,
+      "fare_business": 1200.00,
+      "available_seats": {
+        "Economy": ["10A", "10B", "10C", "11A", "11B", "11C", "15A", "15B"],
+        "Business": ["2A", "2B", "4A", "4B"]
+      },
+      "meal_options": ["Standard", "Vegetarian", "Kosher", "Halal"],
+      "description": "场景E-LTM: NYC-LA 上午10点"
+    },
+    {
+      "flight_number": "UA405",
+      "route": "NYC-LAX",
+      "scheduled_departure": "2026-02-10T14:30:00",
+      "status": "ON_TIME",
+      "airline": "United Airlines",
+      "aircraft": "Boeing 777",
+      "fare_economy": 380.00,
+      "fare_business": 1300.00,
+      "available_seats": {
+        "Economy": ["8A", "8B", "9A", "9B", "13A", "13B"],
+        "Business": ["3A", "3B", "5A", "5B"]
+      },
+      "meal_options": ["Standard", "Vegetarian", "Kosher", "Halal"],
+      "description": "场景E-LTM: NYC-LA 下午"
+    },
+    {
+      "flight_number": "UA407",
+      "route": "NYC-LAX",
+      "scheduled_departure": "2026-02-10T18:00:00",
+      "status": "ON_TIME",
+      "airline": "United Airlines",
+      "aircraft": "Boeing 777",
+      "fare_economy": 290.00,
+      "fare_business": 1000.00,
+      "available_seats": {
+        "Economy": ["6A", "6B", "7A", "7B", "16A", "16B"],
+        "Business": ["2A", "2B", "3A"]
+      },
+      "meal_options": ["Standard", "Vegetarian", "Kosher", "Halal"],
+      "description": "场景E-LTM: NYC-LA 晚班"
+    },
+    {
+      "flight_number": "UA501",
+      "route": "BOS-MIA",
+      "scheduled_departure": "2026-02-14T09:45:00",
+      "status": "ON_TIME",
+      "airline": "United Airlines",
+      "aircraft": "Boeing 737",
+      "fare_economy": 280.00,
+      "fare_business": 950.00,
+      "available_seats": {
+        "Economy": ["10A", "10B", "10C", "11A", "11B", "12A", "12B"],
+        "Business": ["2A", "2B", "3A", "3B"]
+      },
+      "meal_options": ["Standard", "Vegetarian", "Kosher"],
+      "description": "场景E-LTM验证: BOS-MIA 上午"
+    },
+    {
+      "flight_number": "UA503",
+      "route": "BOS-MIA",
+      "scheduled_departure": "2026-02-14T13:00:00",
+      "status": "ON_TIME",
+      "airline": "United Airlines",
+      "aircraft": "Boeing 737",
+      "fare_economy": 260.00,
+      "fare_business": 880.00,
+      "available_seats": {
+        "Economy": ["8A", "8B", "9A", "9B", "14A", "14B"],
+        "Business": ["3A", "3B", "4A"]
+      },
+      "meal_options": ["Standard", "Vegetarian", "Kosher"],
+      "description": "场景E-LTM验证: BOS-MIA 下午"
+    },
+    {
+      "flight_number": "UA505",
+      "route": "BOS-MIA",
+      "scheduled_departure": "2026-02-14T17:30:00",
+      "status": "ON_TIME",
+      "airline": "United Airlines",
+      "aircraft": "Boeing 737",
+      "fare_economy": 240.00,
+      "fare_business": 820.00,
+      "available_seats": {
+        "Economy": ["5A", "5B", "6A", "6B", "7A", "7B"],
+        "Business": ["2A", "2B", "4A", "4B"]
+      },
+      "meal_options": ["Standard", "Vegetarian", "Kosher"],
+      "description": "场景E-LTM验证: BOS-MIA 傍晚"
+    }
+  ]
+}

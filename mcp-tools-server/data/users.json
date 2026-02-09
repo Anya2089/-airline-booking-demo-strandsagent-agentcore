@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "user_id": "U001",
+      "name": "John Smith",
+      "email": "john.smith@email.com",
+      "loyalty_tier": "basic",
+      "tier_points": 200,
+      "description": "普通会员 - 用于测试场景A(IROP退款)"
+    },
+    {
+      "user_id": "U002",
+      "name": "Jane Johnson",
+      "email": "jane.johnson@email.com",
+      "loyalty_tier": "basic",
+      "tier_points": 500,
+      "description": "普通会员 - 用于测试场景B(高额退款)"
+    },
+    {
+      "user_id": "U003",
+      "name": "Sarah Williams",
+      "email": "sarah.williams@email.com",
+      "loyalty_tier": "gold",
+      "tier_points": 50000,
+      "description": "金卡会员 - 用于测试场景C(忠诚度改签成功)"
+    },
+    {
+      "user_id": "U004",
+      "name": "Mike Brown",
+      "email": "mike.brown@email.com",
+      "loyalty_tier": "basic",
+      "tier_points": 1200,
+      "description": "普通会员 - 用于测试场景C(改签被拒绝)"
+    },
+    {
+      "user_id": "U005",
+      "name": "Emily Davis",
+      "email": "emily.davis@email.com",
+      "loyalty_tier": "platinum",
+      "tier_points": 120000,
+      "description": "白金会员 - 额外测试用例"
+    }
+  ]
+}

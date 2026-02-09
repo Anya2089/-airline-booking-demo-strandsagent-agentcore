@@ -1,0 +1,25 @@
+{
+  "policies": {
+    "high_value_refund_protection": {
+      "enabled": true,
+      "threshold_amount": 1000.00,
+      "action": "BLOCK",
+      "escalation": "manual_approval",
+      "description": "超过$1000的退款需要人工审批"
+    },
+    "irop_full_refund_permit": {
+      "enabled": true,
+      "qualifying_statuses": ["CANCELLED", "SIGNIFICANT_DELAY"],
+      "delay_threshold_minutes": 180,
+      "action": "PERMIT",
+      "description": "航班取消或严重延误(>3小时)强制全额退款"
+    },
+    "loyalty_change_fee_waiver": {
+      "enabled": true,
+      "eligible_tiers": ["gold", "platinum"],
+      "waived_amount": 200.00,
+      "action": "PERMIT",
+      "description": "金卡和白金会员豁免改签费"
+    }
+  }
+}

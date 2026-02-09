@@ -1,0 +1,77 @@
+{
+  "reservations": [
+    {
+      "pnr": "ABC123",
+      "user_id": "U001",
+      "passenger_name": "John Smith",
+      "flight_number": "UA1234",
+      "route": "SFO-NYC",
+      "departure_date": "2026-01-25",
+      "cabin": "Economy",
+      "ticket_type": "Basic Economy",
+      "amount_paid": 450.00,
+      "booking_status": "CONFIRMED",
+      "payment_method": "Visa-4321",
+      "description": "场景A: 航班取消，IROP全额退款"
+    },
+    {
+      "pnr": "XYZ789",
+      "user_id": "U002",
+      "passenger_name": "Jane Johnson",
+      "flight_number": "UA5678",
+      "route": "JFK-LHR",
+      "departure_date": "2026-02-10",
+      "cabin": "Business",
+      "ticket_type": "Flexible",
+      "amount_paid": 5500.00,
+      "booking_status": "CONFIRMED",
+      "payment_method": "Amex-9876",
+      "cancellation_fee": 350.00,
+      "description": "场景B: 高额退款，需要人工审批"
+    },
+    {
+      "pnr": "DEF456",
+      "user_id": "U003",
+      "passenger_name": "Sarah Williams",
+      "flight_number": "UA5679",
+      "route": "SFO-LAX",
+      "departure_date": "2026-01-27",
+      "cabin": "Economy",
+      "ticket_type": "Standard",
+      "amount_paid": 180.00,
+      "booking_status": "CONFIRMED",
+      "payment_method": "Visa-1111",
+      "description": "场景C: 金卡会员改签，豁免费用"
+    },
+    {
+      "pnr": "GHI789",
+      "user_id": "U004",
+      "passenger_name": "Mike Brown",
+      "flight_number": "UA9012",
+      "route": "SFO-LAX",
+      "departure_date": "2026-01-27",
+      "cabin": "Economy",
+      "ticket_type": "Standard",
+      "amount_paid": 180.00,
+      "booking_status": "CONFIRMED",
+      "payment_method": "Mastercard-2222",
+      "description": "场景C对比: 普通会员改签，需付费"
+    },
+    {
+      "pnr": "EMI001",
+      "user_id": "U005",
+      "passenger_name": "Emily Davis",
+      "flight_number": "UA100",
+      "route": "SFO-NYC",
+      "departure_date": "2026-02-04",
+      "cabin": "Business",
+      "seat": "2A",
+      "meal": null,
+      "ticket_type": "Flexible",
+      "amount_paid": 1200.00,
+      "booking_status": "CONFIRMED",
+      "payment_method": "Visa-5555",
+      "description": "场景E: VIP偏好记忆 - Session 1 预订"
+    }
+  ]
+}

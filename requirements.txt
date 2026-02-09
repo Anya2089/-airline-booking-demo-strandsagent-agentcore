@@ -1,0 +1,35 @@
+# Strands Agent框架
+strands-agents>=1.22.0
+strands-agents-tools>=0.2.19
+
+# MCP 客户端 (Gateway 集成)
+mcp>=1.10.0
+httpx>=0.27.0
+
+# AWS服务
+boto3>=1.34.0
+botocore>=1.34.0
+
+# 数据处理
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# 终端UI
+rich>=13.0.0
+prompt-toolkit>=3.0.0
+
+# Web UI
+streamlit>=1.28.0
+
+# 日志
+loguru>=0.7.0
+
+# 工具
+python-dotenv>=1.0.0
+
+# AgentCore Runtime
+bedrock-agentcore-starter-toolkit
+
+# AgentCore Memory (Session Manager 集成)
+# 注意: Memory SDK 包含在 bedrock-agentcore-starter-toolkit 中
+# 如果单独安装: bedrock-agentcore-memory
